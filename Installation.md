@@ -6,38 +6,44 @@
 
 <a id="english"></a>
 
-# Main menu
+# Installation
 
-At the top, the program shows its version and the list of power plans (`*` marks the active one). If a required update is pending, a red banner appears.
+**Requirements:** Windows 10 or 11. The program uses `powercfg.exe`, so it does not run on other systems (it shows a message and exits).
 
-| № | Item | What it does |
-|---|---|---|
-| 1 | Automatic configuration | One-step modes: [Automatic setup](Automatic-setup) |
-| 2 | Advanced settings | [Advanced settings](Advanced-settings) |
-| 3 | Check for updates | [Settings and updates](Settings-and-updates#checking-for-updates) |
-| 4 | Support the author | Opens the Cloudtips page in your browser |
-| 5 | Settings | Language, timeouts, update options, interface |
-| 6 | Go back | Not available here — you're already in the main menu |
-| 7 | Exit | Closes the program |
+### Installer
+1. Download `PowerSetSetup_installer.exe` from [Releases](https://github.com/BrocatScript/PowerSetSetup/releases/latest).
+2. Choose the install path and wait for the installation to finish.
+3. Launch PowerSetSetup.
 
-**Shortcuts:** `b` / `back` — back, `e` / `exit` — exit. Typing `ru` or `en` in the main menu switches the interface language.
+### Portable version
+Download the archive from Releases, unpack it and run the program from the folder. When an update is available, the program downloads a new archive (ZIP, 7z or RAR, depending on the release); you unpack it and replace the old files yourself.
+
+### SmartScreen / antivirus warnings
+A new unsigned program may trigger a warning. Download only from the official [Releases](https://github.com/BrocatScript/PowerSetSetup/releases) page and make sure the file came from there before allowing it to run.
+
+### Where the program stores files
+- `logs/logs.txt` — the log of the current run (overwritten on every launch)
+- `data/config/config.json` — settings (language, update options)
 
 ---
 
 <a id="русский"></a>
 
-# Главное меню
+# Установка
 
-Вверху программа показывает версию и список схем электропитания (`*` — активная). Если ожидается обязательное обновление, появляется красная плашка.
+**Требования:** Windows 10 или 11. Программа использует `powercfg.exe`, поэтому на других системах не работает (выводит сообщение и закрывается).
 
-| № | Пункт | Что делает |
-|---|---|---|
-| 1 | Автоматическая настройка | Режимы в один шаг: [Автоматическая настройка](Automatic-setup) |
-| 2 | Расширенные параметры | [Расширенные параметры](Advanced-settings) |
-| 3 | Проверить обновления | [Настройки и обновления](Settings-and-updates#проверка-обновлений) |
-| 4 | Поддержать автора | Открывает страницу Cloudtips в браузере |
-| 5 | Настройки | Язык, таймауты, параметры обновлений, интерфейс |
-| 6 | Вернуться назад | Здесь недоступно — вы уже в главном меню |
-| 7 | Выйти | Закрывает программу |
+### Установщик
+1. Скачайте `PowerSetSetup_installer.exe` со страницы [Релизов](https://github.com/BrocatScript/PowerSetSetup/releases/latest).
+2. Выберите путь установки и дождитесь окончания.
+3. Запустите PowerSetSetup.
 
-**Быстрые команды:** `b` / `back` — назад, `e` / `exit` — выход. Ввод `ru` или `en` в главном меню переключает язык интерфейса.
+### Портативная версия
+Скачайте архив из Релизов, распакуйте и запускайте программу из папки. Когда выходит обновление, программа скачивает новый архив (ZIP, 7z или RAR, в зависимости от релиза); вы распаковываете его и заменяете старые файлы сами.
+
+### Предупреждения SmartScreen / антивируса
+Новая программа без подписи может вызвать предупреждение. Скачивайте только со страницы [Релизов](https://github.com/BrocatScript/PowerSetSetup/releases) и убедитесь, что файл скачан оттуда, прежде чем разрешать запуск.
+
+### Где программа хранит файлы
+- `logs/logs.txt` — журнал текущего запуска (перезаписывается при каждом старте)
+- `data/config/config.json` — настройки (язык, параметры обновлений)
